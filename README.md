@@ -1,1 +1,2 @@
 # computational-thinking
+In task 3 , changing update_data also changed data. this happens because list(data) creates a shallow copy , the inner  lists are still shared between both variables , so modifying one affects the other.
